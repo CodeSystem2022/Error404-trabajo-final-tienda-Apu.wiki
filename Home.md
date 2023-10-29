@@ -191,6 +191,6 @@ Si estás usando una Chromebook y Cloud9, haga clic en la URL de la ventana emer
 
 ¡Enhorabuena! ¡Has creado tu primer sitio web y lo has iniciado usando un servidor web! ¿No es genial?
 
-![¡La instalación ha funcionado!](images/install_worked.png)
+![¡La instalación ha funcionado!](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*UunTf6__I0O49M063v6_Uw.png)
 
 Tenga en cuenta que una ventana de comandos sólo puede ejecutar una cosa a la vez, y la ventana de comandos que abrió antes está ejecutando el servidor web. Mientras el servidor web esté corriendo y esperando solicitudes adicionales, la terminal aceptará nuevo texto pero no ejecutará nuevos comandos.
